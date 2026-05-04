@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Pokémon Finder</h1>
+
+    <input type="text" id="pokemonName" placeholder="Enter Pokémon name">
+    <div id="suggestions"></div>
+
+    <button onclick="fetchData()">Find Pokémon</button>
+
+    <p id="error"></p>
+    <div id="loader" class="loader" style="display:none;"></div>
+
+    <img id="pokemonImage" style="display:none;">
+    <img id="pokemonShiny" style="display:none;">
+
+    <button id="shinyBtn" style="display:none;" onclick="toggleShiny()">Show Shiny</button>
+
+    <div id="pokemonInfo" style="display:none;">
+        <h2 id="pokeName"></h2>
+        <p id="pokeType"></p>
+        <p id="pokeHeight"></p>
+        <p id="pokeWeight"></p>
+
+        <h3>Base Stats</h3>
+        <ul id="statsList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

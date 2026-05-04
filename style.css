@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f0f0f0;
+}
+
+#pokemonImage, #pokemonShiny {
+    width: 200px;
+    margin-top: 20px;
+}
+
+.loader {
+    border: 6px solid #ddd;
+    border-top: 6px solid #ffcb05;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 20px auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+#suggestions {
+    background: white;
+    width: 200px;
+    margin: auto;
+    border-radius: 5px;
+    text-align: left;
+}
+
+#suggestions div {
+    padding: 5px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background: #eee;
+}
+
+#error {
+    color: red;
+    font-weight: bold;
+}
+
+#pokemonImage,
+#pokemonShiny {
+    display: block;
+    margin: 20px auto;
+}
